@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Musical Chair Controller</title>
+	<link rel="stylesheet" href="./styles.css" />
+	<script src="https://www.youtube.com/iframe_api"></script>
+</head>
+<body>
+	<header class="app-header">
+		<h1>Musical Chair - Developed by <b>Akash Kanni</b></h1>
+	</header>
+	<main class="app">
+		<section class="controls">
+			<button id="prevBtn" type="button" title="Previous song">◀ Prev</button>
+			<div class="now-playing">
+				<div class="label">Now Playing</div>
+				<div id="songTitle" class="title">—</div>
+			</div>
+			<button id="nextBtn" type="button" title="Next song">Next ▶</button>
+			<button id="startBtn" type="button" class="primary">Start Music</button>
+
+			<div class="boost-row">
+				<button id="semiBoostBtn" type="button" class="accent" title="Semifinal timer (90–120s)">Semifinal Boost</button>
+				<button id="finalBoostBtn" type="button" class="accent" title="Final timer (120–150s)">Final Boost</button>
+			</div>
+		</section>
+
+		<section class="status">
+			<div id="status">Ready. Use Prev/Next to browse the playlist, then Start Music.</div>
+		</section>
+
+		<section class="player">
+			<div id="player" class="player-frame"></div>
+		</section>
+	</main>
+
+	<script src="./app.js"></script>
+</body>
+</html> 
